@@ -1,35 +1,45 @@
-# Meme Search App
+Meme search web application
+Description;
+It is built using React.js , Tailwind and API provided
 
-Yeh project React, 
-Vite aur Tailwind CSS ka use karke banaya gaya ek simple 
-Meme Search application hai. Isme ImgFlip API se memes fetch 
-hote hain aur user search bar me type karke memes ko filter kar sakta hai.
+PROJECT OVERVIEW;
+The project is basically searches the memes. When we search the specific meme like "DISASTER GIRL" it will show all the memes related to it.
 
-## Technologies
-- React.js
-- Vite
-- Tailwind CSS
-- React Router DOM
-- ImgFlip API
+USED tech stacks:
+1. React for UI (used React hooks (`useState', `useEffect`)
+)
+2. Tailwind CSS for responsive and modern UI styling
+3. API for feteching the meme 
 
-## Features
-- Clean gradient UI
-- Search bar ke through meme filtering
-- API se live meme data fetch
-- Responsive meme cards
-- Loading skeleton
-- Meme details page
+The application allows the user to search for memes by entering a keyword.  
+It fetches meme data from the imgflip api and displays all the memes whose names match the search text.
 
-## Folder Structure
+Yeh API mujhe 100+ popular memes deti hai jisme:
+Name  
+Image URL  
+Size  
+Id  
+
+--Jab user search button dabata hai:
+Search keyword lowercase me convert hota hai  
+Meme list filter hoti hai  
+Sirf woh memes show hote hain jinke name me woh keyword milta hai  
+
+Page ke start me:
+Sirf search bar dikhai deta hai  
+Koi meme show nahi hota (clean UI)
+
+Maine Tailwind ka use kiya:
+Responsive grid layout ke liye  
+Search bar ko rounded + attractive banane ke liye  
+Hover effects add karne ke liye  
+Gradient background dene ke liye  
+
 src/
-  components/
-  pages/
-  App.jsx
-  main.jsx
-  index.css
-
-## How to Run
-npm install  
-npm run dev  
-
-Is project me basic React concepts, API fetching aur Tailwind styling ka use kiya gaya hai.
+├── components/
+│ └── SearchBar.jsx
+├── pages/
+│ └── Home.jsx
+├── App.jsx
+├── main.jsx
+└── index.css
